@@ -1,0 +1,7 @@
+build/
+__pycache__/
+*.pyc
+lean/.lake/
+figures/*.png
+# timings from recordings whose license is unclear, see data/README.md
+data/repair_ratio.csv

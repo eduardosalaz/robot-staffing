@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Staffing a Repair Queue That Learns: How Many Robots per Person? Code, data and formal proofs"
+type: software
+authors:
+  - family-names: "Salazar Treviño"
+    given-names: "Eduardo"
+  - family-names: "Gómez-Rocha"
+    given-names: "José Emmanuel"
